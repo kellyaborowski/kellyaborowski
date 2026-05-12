@@ -1,4 +1,19 @@
-Engineering Manager with 10+ years building distributed systems and 5+ years leading engineering teams. Background in event-driven architecture, microservices, AWS, Kafka, and PostgreSQL. I stay close to the work by driving architectural direction, code reviews, and system design while leading teams focused on reliability and delivery.
+# Hi, I'm Kelly
+
+Engineering Manager with 10+ years building distributed systems and 5+ years leading engineering teams. Background in event-driven architecture, microservices, and cloud infrastructure on AWS. I stay close to the work by driving architectural direction, code reviews, and system design while leading teams focused on reliability and delivery.
+
+__Leadership & Delivery__ Team & manager development · Org design ·
+Hiring · Delivery planning · Agile delivery · Cross-functional collab · 
+Stakeholder alignment · Incident response
+__Platform & Architecture__ Distributed systems · Microservices · 
+REST APIs · Event-driven architecture · Data modeling · 
+System design · Third-party API integrations
+__Technologies__ Java · Node.js · JavaScript · MySQL · PostgreSQL · Drools · 
+AWS (SQS, SNS, S3, DynamoDB) · Kafka · React · Kubernetes · Dynatrace
+
+[LinkedIn](https://linkedin.com/in/kelly-borowski)
+
+
 
 <!--
 **kellyaborowski/kellyaborowski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
