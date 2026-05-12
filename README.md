@@ -1,4 +1,4 @@
-## Hi there 👋
+Engineering Manager with 10+ years building distributed systems and 5+ years leading engineering teams. Background in event-driven architecture, microservices, AWS, Kafka, and PostgreSQL. I stay close to the work by driving architectural direction, code reviews, and system design while leading teams focused on reliability and delivery.
 
 <!--
 **kellyaborowski/kellyaborowski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
